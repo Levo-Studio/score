@@ -376,7 +376,9 @@ immer der bessere.
 
 ## Vom PR bis in den App Store
 
-1. Du machst den PR auf. Ich lese ihn selbst und kommentiere.
+1. Du machst den PR auf und trägst dich darin selbst in die
+   [Credits](README.md#credits) ein. Die Regeln dafür stehen dort. Ich lese den
+   PR selbst und kommentiere.
 2. Was ich anmerke, arbeitest du ein. **Alle offenen Punkte werden geschlossen,
    bevor gemergt wird** — auch die kleinen. Wenn du anderer Meinung bist, sag
    das; ich habe mich in diesem Projekt oft genug geirrt.
@@ -384,9 +386,8 @@ immer der bessere.
 4. Ich baue das Archiv in Xcode, lade es hoch und reiche die Version bei Apple
    ein. Das übernehme ich, weil Zertifikat und App-Store-Zugang an mir hängen.
 5. Ich sage dir Bescheid, sobald deine Änderung live ist.
-6. Du darfst dich in die Credits im [README](README.md#credits) eintragen — die
-   Regeln dafür stehen dort. Ausserdem stehst du in den Release-Notes bei Apple,
-   siehe unten.
+6. Ab dann stehst du in den Credits und in den Release-Notes bei Apple, siehe
+   unten.
 
 Wie lange Schritt 4 dauert, hängt an Apple. Üblich ist ein Tag, manchmal drei.
 

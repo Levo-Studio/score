@@ -65,21 +65,17 @@ Tests und Regeln für Beiträge: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 **Contributors**
 
-<!-- Neue Zeilen bitte unten anhängen, alphabetisch nach Name.
+<!-- Neue Zeilen alphabetisch nach Name einsortieren.
      Format: | Name | @github | Was | PR | -->
 
 | Name | GitHub | Beitrag | PR |
 |---|---|---|---|
 | _noch niemand_ | | | |
 
-Wenn dein PR gemergt und die Version veröffentlicht ist, trägst du dich selbst
-ein, im selben PR wie der Beitrag:
-
-- Eine Zeile, ein Beitrag, in wenigen Worten („Formel Bayern", „Fix im Import").
-- GitHub-Handle statt Mailadresse, keine Logos, keine Firmen- oder Werbelinks.
-- Nur dich selbst, niemanden sonst.
-
-Einträge, die davon abweichen, werden entfernt.
+Mit deinem Beitrag trägst du dich im selben PR selbst ein: eine Zeile pro
+Beitrag in wenigen Worten („Formel Bayern"), GitHub-Handle statt Mailadresse,
+keine Logos, Firmen- oder Werbelinks, nur dich selbst. Abweichende Einträge
+werden entfernt.
 
 ## Lizenz
 

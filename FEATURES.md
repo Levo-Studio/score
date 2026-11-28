@@ -57,7 +57,7 @@ Dateien: `Score/Features/Subjects/`, `Score/Features/GradeEntry/`
 ## Die Rechnung
 
 **Kursblock und Prüfungsblock** nach der Abiturverordnung Baden-Württembergs,
-Note aus der amtlichen Tabelle. Ausführlich im [README](README.md#die-rechnung).
+Note aus der amtlichen Tabelle. Ausführlich in [docs/calculation.md](docs/calculation.md).
 
 **Aufschlüsselung zum Aufklappen** — jede Zwischenzahl der Rechnung: welche 40
 Kurse zählen, welche zwei Leistungsfächer doppelt, woher die Kurse kommen, wo

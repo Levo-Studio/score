@@ -313,7 +313,7 @@ mit — im **selben PR**, nicht hinterher:
 | Datei | Wann fällig |
 |---|---|
 | [`FEATURES.md`](FEATURES.md) | Immer, wenn ein Feature dazukommt, verschwindet oder sich merklich anders verhält. Auch der Abschnitt „Was es (noch) nicht gibt" will gepflegt sein — was du gebaut hast, steht dort vielleicht noch als Lücke. |
-| [`README.md`](README.md) | Wenn sich etwas ändert, das im README steht: die Rechnung, die Architektur, Zahlen wie Tests oder Katalog-Schlüssel, die Bau-Anleitung. |
+| [`README.md`](README.md), [`docs/`](docs/) | Wenn sich etwas ändert, das dort steht: die Rechnung ([`docs/calculation.md`](docs/calculation.md)), die Architektur ([`docs/architecture.md`](docs/architecture.md)), Zahlen wie Tests oder Katalog-Schlüssel, die Bau-Anleitung. |
 | `CONTRIBUTING.md` | Wenn sich ändert, wie man beiträgt — neue Abhängigkeit, neuer Testbefehl, neue Struktur. |
 
 Warum ich darauf bestehe: Ich habe beim Aufräumen vier Zahlen im README

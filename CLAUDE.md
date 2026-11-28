@@ -6,15 +6,17 @@ in diesem Repository.
 
 ## Zuerst lesen
 
-Drei Dateien im Repo gelten mit. Lies sie, bevor du etwas anfasst:
+Diese Dateien im Repo gelten mit. Lies sie, bevor du etwas anfasst:
 
 - `CONTRIBUTING.md` — derselbe Inhalt wie hier, nur im vollen Text und für
   Menschen geschrieben. Im Zweifel gilt, was dort steht.
-- `README.md` — die Rechnung (Kursblock, Prüfungsblock, Notentabelle) und die
-  Architektur. Wer an einer Formel arbeitet, hat das gelesen.
+- `README.md` — Überblick, Bauen, Credits, Lizenz.
+- `docs/calculation.md` — die Rechnung (Kursblock, Prüfungsblock,
+  Notentabelle). Wer an einer Formel arbeitet, hat das gelesen.
+- `docs/architecture.md` — Architektur und Verschlüsselung.
 - `FEATURES.md` — was die App heute kann und was ausdrücklich noch fehlt.
 
-Diese drei werden bei Feature-Änderungen **mitgezogen**, im selben Commit
+Sie werden bei Feature-Änderungen **mitgezogen**, im selben Commit
 beziehungsweise PR. Siehe „Doku gehört zur Änderung".
 
 ## Was Score ist
@@ -288,8 +290,9 @@ Im **selben** Commit beziehungsweise PR, nicht hinterher:
 - `FEATURES.md` — immer, wenn ein Feature dazukommt, verschwindet oder sich
   merklich anders verhält. Auch der Abschnitt „Was es (noch) nicht gibt" will
   gepflegt sein.
-- `README.md` — wenn sich etwas ändert, das dort steht: die Rechnung, die
-  Architektur, Zahlen wie Testanzahl oder Katalogschlüssel, die Bau-Anleitung.
+- `README.md` und `docs/` — wenn sich etwas ändert, das dort steht: die
+  Rechnung, die Architektur, Zahlen wie Testanzahl oder Katalogschlüssel, die
+  Bau-Anleitung.
 - `CONTRIBUTING.md` — wenn sich ändert, wie man beiträgt: neue Abhängigkeit,
   neuer Befehl, neue Struktur.
 

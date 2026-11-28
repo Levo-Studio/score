@@ -77,7 +77,7 @@ Vor jedem Schema-Deploy:
 python3 scripts/check-encryption.py
 ```
 
-## Architekturregeln — nicht verhandelbar
+## Architekturregeln
 
 **Der Rechenkern kennt keine Datenbank.** `Score/Calculation/` — `SubjectMath`,
 `BlockOneCalculator`, `BlockTwoCalculator`, `AbiturGradeTable`, `AbiturResult` —

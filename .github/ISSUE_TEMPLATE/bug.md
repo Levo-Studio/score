@@ -24,7 +24,7 @@ assignees: ''
 - iOS-Version:
 - Gerät oder Simulator-Modell:
 - Betrifft: iPhone / iPad / beide
-- App-Version (iOS-Einstellungen › Allgemein › iPhone-Speicher › Score):
+- App-Version (iOS-Einstellungen › Allgemein › iPhone-/iPad-Speicher › Score):
 
 ## Screenshot
 

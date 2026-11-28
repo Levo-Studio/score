@@ -572,9 +572,9 @@ Prozent stimmt, merkt den Fehler genau dann, wenn es zu spät ist.
 
 ## Lizenz
 
-Score ist **Open Source mit Grenzen** (siehe [`LICENSE`](LICENSE)). Lesen, ändern,
-selbst bauen und für sich ausführen ist erlaubt — und du darfst deine Fassung
-kostenlos über dein eigenes TestFlight an einen begrenzten Kreis verteilen, unter
+Score ist **source-available**, nicht Open Source (siehe [`LICENSE`](LICENSE)).
+Lesen, ändern, selbst bauen und für sich ausführen ist erlaubt. Du darfst deine
+Fassung auch kostenlos über dein eigenes TestFlight an einen begrenzten Kreis verteilen, unter
 eigenem Namen und mit Hinweis auf die Herkunft.
 
 Nicht erlaubt: App Store oder ein anderer Store, Verkauf und jede entgeltliche

@@ -275,8 +275,9 @@ manchmal drei.
 
 ## Lizenz
 
-Open Source mit Grenzen. Der Code ist offen: lesen, klonen, ändern, selbst bauen,
-auf deinen Geräten benutzen. **Du darfst deine eigene Fassung sogar über dein
+Source-available, keine Open-Source-Lizenz im Sinne der Open Source Definition.
+Der Code ist offen: lesen, klonen, ändern, selbst bauen, auf deinen Geräten
+benutzen. **Du darfst deine eigene Fassung sogar über dein
 eigenes TestFlight verteilen** — kostenlos, an einen Kreis, den du kennst, unter
 eigenem Namen und mit dem Hinweis, dass sie auf Score beruht, aber nicht von
 Levo Studio kommt.

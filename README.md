@@ -17,6 +17,8 @@
   <a href="CONTRIBUTING.md">Mitbauen</a>
 </p>
 
+> **Wartungsmodus.** Score wird gepflegt: Fehler werden behoben und die App bleibt mit neuen iOS-Versionen kompatibel, neue Funktionen sind aber nicht geplant. Pull Requests sind willkommen, siehe [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ---
 
 Score rechnet das baden-württembergische Abitur so, wie es amtlich gerechnet

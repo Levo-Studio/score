@@ -8,7 +8,7 @@ Score/
   Core/Design/   Farben, Typografie, Masse, Bewegung, Komponenten
   Core/…         Daten, Einstellungen, Formatierung, Medien
   Features/      ein Ordner je Bildschirm
-ScoreTests/      487 Tests in 60 Suites (Swift Testing)
+ScoreTests/      539 Tests in 66 Suites (Swift Testing)
 scripts/         check-encryption.py
 ```
 
@@ -31,7 +31,7 @@ damit sie nicht an einer von hundert Aufrufstellen vergessen werden kann.
 **iPhone und iPad teilen Modelle, Rechenkern und Design-Schicht**, haben aber
 eigene Shells (`MainShell` mit Tab-Bar, `PadShell` mit Sidebar und Split View).
 
-Oberflächensprache ist **Deutsch**, 439 Einträge im String-Katalog, von Hand
+Oberflächensprache ist **Deutsch**, 445 Einträge im String-Katalog, von Hand
 gepflegt. Schriften sind Archivo und Public Sans, beide unter der SIL Open Font
 License.
 
@@ -42,7 +42,7 @@ Verschlüsselt wird ein Feld aber nur, wenn es `@Attribute(.allowsCloudEncryptio
 trägt — dann landet es in `CKRecord.encryptedValues`, und der Schlüssel hängt am
 iCloud-Schlüsselbund. Apple sieht die Struktur der Daten, nicht ihre Werte.
 
-**31 von 31 gespeicherten Attributen** tragen das Flag. Ausgenommen sind nur die
+**36 von 36 gespeicherten Attributen** tragen das Flag. Ausgenommen sind nur die
 vier Beziehungen: sie werden als `CKReference` gespiegelt, und eine Referenz muss
 für CloudKit auflösbar bleiben.
 
@@ -54,7 +54,7 @@ Schema-Deploy:
 
 ```bash
 python3 scripts/check-encryption.py
-# 31 von 31 gespeicherten Attributen verschlüsselt, 4 Beziehungen ausgenommen.
+# 36 von 36 gespeicherten Attributen verschlüsselt, 4 Beziehungen ausgenommen.
 ```
 
 Exit 0, wenn alles sitzt, sonst 1.

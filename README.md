@@ -60,6 +60,13 @@ DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild \
 
 Tests und Regeln für Beiträge: [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Website
+
+Die Website unter [score.levo-studio.com](https://score.levo-studio.com) liegt in
+`site/`: statische Seiten ohne Build und ohne Skripte. Jeder Push auf `main`,
+der `site/` ändert, veröffentlicht sie über GitHub Pages
+(`.github/workflows/pages.yml`).
+
 ## Credits
 
 **Creator und Maintainer:** [Julius Grimm](https://github.com/justthatrandomcoder),

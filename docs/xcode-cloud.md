@@ -8,12 +8,12 @@ nicht mit Exit 0 endet.
 
 ## Einmal einrichten
 
-1. App Store Connect → Apps → Score → Reiter **Xcode Cloud** → **Get Started**.
-   Falls das nur in Xcode angeboten wird: einmal in Xcode unter
-   Integrate → Create Workflow… starten. Danach geht alles im Browser.
+1. Der Start geht nur in Xcode, einmal: `Score.xcodeproj` öffnen,
+   Integrate → Create Workflow…, Produkt `Score` wählen.
 2. **GitHub verbinden** und Xcode Cloud Lesezugriff auf `Levo-Studio/score`
    geben, nur auf dieses Repository.
-3. Workflow **Release** anlegen:
+3. Workflow **Release** anlegen, in Xcode oder danach im Browser unter
+   App Store Connect → Xcode Cloud:
    - Start Condition: **Branch Changes**, Branch `main`.
    - Unter **Files and Folders** nur `Score/` und `Score.xcodeproj/` auswählen.
      Merges, die nur Doku oder CI ändern, starten dann keinen Build.

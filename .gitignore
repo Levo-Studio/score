@@ -23,6 +23,3 @@ Packages/
 .env
 .env.*
 !.env.example
-
-# Worktrees paralleler Agenten
-.claude/worktrees/

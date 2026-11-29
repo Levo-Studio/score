@@ -41,9 +41,13 @@ jobs:
           echo "SIMULATOR_ID=$UDID" >> "$GITHUB_ENV"
           echo "Using simulator $UDID"
 
+      # Serial on purpose: the sync tests wait on the wall clock with
+      # 10-second deadlines. Run in parallel on a small runner, single tests
+      # take longer than that and fail although the code is fine.
       - name: Build and test
         run: |
           xcodebuild test \
             -project Score.xcodeproj -scheme Score \
             -destination "id=$SIMULATOR_ID" \
+            -parallel-testing-enabled NO \
             CODE_SIGNING_ALLOWED=NO

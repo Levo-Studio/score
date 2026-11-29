@@ -6,52 +6,56 @@
 <title>Datenschutz – Score</title>
 <meta name="description" content="Wie Score mit deinen Daten umgeht: kein Konto, kein Server, keine Analytics.">
 <meta name="referrer" content="no-referrer">
-<style>:root{color-scheme:light dark;--bg:#fafafa;--fg:#0e0e10;--muted:#545451;--line:rgba(0,0,0,.12);--acc:#0a6640}
-@media (prefers-color-scheme:dark){:root{--bg:#070708;--fg:#fff;--muted:#a3a39f;--line:#232325;--acc:#5be38b}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:40px 24px 96px}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-bottom:40px}
-header a{font-weight:600;color:var(--fg);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{font-weight:400;color:var(--muted);padding:8px 0}
-a{color:var(--acc)}a:hover{opacity:.75}
-h1{margin:0 0 12px;font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:600;letter-spacing:-.02em}
-h2{margin:40px 0 8px;font-size:20px;line-height:1.4}
-p{margin:0 0 16px}.muted{color:var(--muted)}.pre{white-space:pre-line}
-dl{margin:24px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
-dt{color:var(--muted)}dd{margin:0;font-weight:600;color:var(--acc)}
-footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}</style>
+<style>:root{color-scheme:light dark;--bg:#ffffff;--text:#3a3a3c;--strong:#111113;--muted:#6b6b70;--line:#e4e4e7;--link:#1f5fbf}
+@media (prefers-color-scheme:dark){:root{--bg:#141516;--text:#b9b9bb;--strong:#ededee;--muted:#8d8d92;--line:#2a2c2e;--link:#7fb0ea}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.75 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+@media (min-width:720px){body{font-size:1.125rem}}
+header{padding:56px 20px 0;text-align:center}
+.title{font:700 1.75rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em;color:var(--strong);text-decoration:none}
+.tagline{display:block;margin-top:12px;font:.8125rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted)}
+main{max-width:calc(44rem + 40px);margin:0 auto;padding:56px 20px 0}
+h1,h2{color:var(--strong);line-height:1.3;text-wrap:balance}
+h1{margin:0 0 12px;font-size:clamp(1.75rem,1.2rem + 2.4vw,2.25rem);letter-spacing:-.02em}
+h2{margin:2.75rem 0 .5rem;font-size:1.25rem;scroll-margin-top:16px}
+p{margin:0 0 1rem}.muted{color:var(--muted)}.pre{white-space:pre-line}
+a{color:var(--link);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+.toc{margin:24px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);list-style:none;font-size:.9375rem;columns:2 14rem}
+.toc a{color:var(--text);text-decoration:none;display:inline-block;padding:3px 0}.toc a:hover{color:var(--strong);text-decoration:underline}
+dl{margin:1rem 0 0}dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--text)}dd{margin:0;color:var(--strong);font-weight:600}
+footer{max-width:calc(44rem + 40px);margin:72px auto 0;padding:24px 20px 48px;border-top:1px solid var(--line);text-align:center;font-size:.875rem;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-bottom:8px}footer a{color:var(--muted);display:inline-block;padding:6px 0}footer a:hover{color:var(--strong)}</style>
 </head>
 <body>
-<div class="wrap">
-<header><a href="/">Score</a><nav aria-label="Seiten"><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a></nav></header>
+<header><a class="title" href="/">Score</a><span class="tagline">Abi-Planer für Baden-Württemberg</span></header>
 <main>
 <h1>Deine Noten bleiben bei dir</h1>
 <p class="muted">Stand: November 2026. Kurz gesagt: kein Konto, kein Server, keine Analytics. Score speichert alles auf deinem Gerät und synchronisiert es über deine eigene iCloud.</p>
-<h2>Wo deine Noten liegen</h2>
+<ul class="toc"><li><a href="#wo-deine-noten-liegen">Wo deine Noten liegen</a></li><li><a href="#verschlusselung">Verschlüsselung</a></li><li><a href="#was-wir-erheben">Was wir erheben</a></li><li><a href="#icloud-und-cloudkit">iCloud und CloudKit</a></li><li><a href="#loschen">Löschen</a></li><li><a href="#diese-website">Diese Website</a></li><li><a href="#kontakt">Kontakt</a></li><li><a href="#deine-rechte">Deine Rechte</a></li><li><a href="#verantwortlicher">Verantwortlicher</a></li><li><a href="#anderungen">Änderungen</a></li></ul>
+<h2 id="wo-deine-noten-liegen">Wo deine Noten liegen</h2>
 <p>Alle Fächer, Halbjahre und einzelnen Leistungen werden auf deinem Gerät gespeichert und über deine eigene iCloud zwischen iPhone und iPad synchronisiert. Es gibt kein Konto bei uns, kein Login und keinen Server, auf dem deine Noten landen.</p>
-<h2>Verschlüsselung</h2>
+<h2 id="verschlusselung">Verschlüsselung</h2>
 <p>Alle gespeicherten Felder sind verschlüsselt. Apple sieht als Betreiber von iCloud die Struktur deiner Daten — also dass es Fächer, Halbjahre und Noten gibt —, nicht aber ihre Werte.</p>
-<h2>Was wir erheben</h2>
+<h2 id="was-wir-erheben">Was wir erheben</h2>
 <p>In der App nichts. Score enthält keine Analytics, kein Crash-Tracking, keine Werbe-IDs und kein Nutzungsprofil. Wir wissen nicht, ob und wie du die App benutzt.</p>
-<h2>iCloud und CloudKit</h2>
+<h2 id="icloud-und-cloudkit">iCloud und CloudKit</h2>
 <p>Die Synchronisierung läuft über CloudKit in deinem persönlichen iCloud-Konto. Für die Speicherung dort ist Apple nach den eigenen Datenschutzbestimmungen verantwortlich. Wir haben auf diesen Bereich keinen Zugriff.</p>
-<h2>Löschen</h2>
+<h2 id="loschen">Löschen</h2>
 <p>Löschst du die App, gehen die lokalen Daten mit. Den iCloud-Anteil entfernst du in den iOS-Einstellungen unter iCloud, oder du exportierst deine Daten vorher in Score und löschst sie danach.</p>
-<h2>Diese Website</h2>
+<h2 id="diese-website">Diese Website</h2>
 <p>Kein Tracking, keine Cookies, kein Consent-Banner. Die Website besteht aus statischen Seiten aus dem öffentlichen Repository der App und wird über GitHub Pages ausgeliefert, einen Dienst der GitHub, Inc. (San Francisco, USA). Um die Seiten auszuliefern und abzusichern, verarbeitet GitHub technisch notwendige Zugriffsdaten: IP-Adresse, Zeitpunkt, aufgerufene Seite und Browser. GitHub ist nach dem EU-US Data Privacy Framework zertifiziert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Die Namensauflösung (DNS) übernimmt DNScale OÜ (Tallinn, Estland). Diese Daten werden nicht mit deiner Nutzung der App verknüpft.</p>
-<h2>Kontakt</h2>
+<h2 id="kontakt">Kontakt</h2>
 <p>Wenn du uns per E-Mail oder Telefon kontaktierst, verarbeiten wir die Daten, die du uns dabei mitteilst, etwa Name, E-Mail-Adresse, Telefonnummer und den Inhalt deiner Nachricht. Wir nutzen sie, um deine Anfrage zu beantworten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, wenn es um einen Vertrag oder vorvertragliche Maßnahmen geht, sonst Art. 6 Abs. 1 lit. f DSGVO. Wir löschen die Daten, sobald wir sie nicht mehr brauchen, außer gesetzliche Aufbewahrungspflichten stehen dem entgegen.</p>
-<h2>Deine Rechte</h2>
+<h2 id="deine-rechte">Deine Rechte</h2>
 <p>Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch nach DSGVO. Eine Anfrage betrifft die Zugriffsdaten dieser Website und, wenn du uns kontaktiert hast, die Daten deiner Anfrage. Außerdem hast du das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO).</p>
-<h2>Verantwortlicher</h2>
+<h2 id="verantwortlicher">Verantwortlicher</h2>
 <p class="pre">Julius Grimm (Levo Studio)
 Europaplatz 2/1, 72072 Tübingen, Deutschland
 <a href="mailto:hello@levo-studio.com">hello@levo-studio.com</a></p>
-<h2>Änderungen</h2>
+<h2 id="anderungen">Änderungen</h2>
 <p>Ändert sich an der Verarbeitung etwas, aktualisieren wir diese Seite und passen das Datum oben an.</p>
 </main>
-<footer>© 2026 Julius Grimm (Levo Studio)</footer>
-</div>
+<footer><nav aria-label="Seiten"><a href="/">Start</a><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a></nav>© 2026 Julius Grimm (Levo Studio)</footer>
 </body>
 </html>

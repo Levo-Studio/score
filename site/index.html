@@ -6,32 +6,35 @@
 <title>Score – Abi-Planer für Baden-Württemberg</title>
 <meta name="description" content="Score rechnet deinen Abischnitt live mit. Kurse eintragen, Block I und Prüfungsblock automatisch berechnet – für die Kursstufe in Baden-Württemberg. Ohne Konto, ohne Server.">
 <meta name="referrer" content="no-referrer">
-<style>:root{color-scheme:light dark;--bg:#fafafa;--fg:#0e0e10;--muted:#545451;--line:rgba(0,0,0,.12);--acc:#0a6640}
-@media (prefers-color-scheme:dark){:root{--bg:#070708;--fg:#fff;--muted:#a3a39f;--line:#232325;--acc:#5be38b}}
-*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
-.wrap{max-width:760px;margin:0 auto;padding:40px 24px 96px}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-bottom:40px}
-header a{font-weight:600;color:var(--fg);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:4px 20px}nav a{font-weight:400;color:var(--muted);padding:8px 0}
-a{color:var(--acc)}a:hover{opacity:.75}
-h1{margin:0 0 12px;font-size:clamp(32px,6vw,44px);line-height:1.15;font-weight:600;letter-spacing:-.02em}
-h2{margin:40px 0 8px;font-size:20px;line-height:1.4}
-p{margin:0 0 16px}.muted{color:var(--muted)}.pre{white-space:pre-line}
-dl{margin:24px 0 0;border-top:1px solid var(--line)}dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
-dt{color:var(--muted)}dd{margin:0;font-weight:600;color:var(--acc)}
-footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--line);font-size:15px;color:var(--muted)}</style>
+<style>:root{color-scheme:light dark;--bg:#ffffff;--text:#3a3a3c;--strong:#111113;--muted:#6b6b70;--line:#e4e4e7;--link:#1f5fbf}
+@media (prefers-color-scheme:dark){:root{--bg:#141516;--text:#b9b9bb;--strong:#ededee;--muted:#8d8d92;--line:#2a2c2e;--link:#7fb0ea}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.75 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+@media (min-width:720px){body{font-size:1.125rem}}
+header{padding:56px 20px 0;text-align:center}
+.title{font:700 1.75rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em;color:var(--strong);text-decoration:none}
+.tagline{display:block;margin-top:12px;font:.8125rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--muted)}
+main{max-width:calc(44rem + 40px);margin:0 auto;padding:56px 20px 0}
+h1,h2{color:var(--strong);line-height:1.3;text-wrap:balance}
+h1{margin:0 0 12px;font-size:clamp(1.75rem,1.2rem + 2.4vw,2.25rem);letter-spacing:-.02em}
+h2{margin:2.75rem 0 .5rem;font-size:1.25rem;scroll-margin-top:16px}
+p{margin:0 0 1rem}.muted{color:var(--muted)}.pre{white-space:pre-line}
+a{color:var(--link);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+.toc{margin:24px 0 0;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);list-style:none;font-size:.9375rem;columns:2 14rem}
+.toc a{color:var(--text);text-decoration:none;display:inline-block;padding:3px 0}.toc a:hover{color:var(--strong);text-decoration:underline}
+dl{margin:1rem 0 0}dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:8px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--text)}dd{margin:0;color:var(--strong);font-weight:600}
+footer{max-width:calc(44rem + 40px);margin:72px auto 0;padding:24px 20px 48px;border-top:1px solid var(--line);text-align:center;font-size:.875rem;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 20px;margin-bottom:8px}footer a{color:var(--muted);display:inline-block;padding:6px 0}footer a:hover{color:var(--strong)}</style>
 </head>
 <body>
-<div class="wrap">
-<header><a href="/">Score</a><nav aria-label="Seiten"><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a></nav></header>
+<header><a class="title" href="/">Score</a><span class="tagline">Abi-Planer für Baden-Württemberg</span></header>
 <main>
 <h1>Score</h1>
 <p>Score rechnet deinen Abischnitt live mit. Kurse eintragen, Block I und Prüfungsblock automatisch berechnet – für die Kursstufe in Baden-Württemberg. Ohne Konto, ohne Server.</p>
 <p><a href="https://apps.apple.com/us/app/score-abitur-planer/id6802958756">Score im App Store</a></p>
 <p><a href="https://github.com/Levo-Studio/score">Quellcode auf GitHub</a></p>
 </main>
-<footer>© 2026 Julius Grimm (Levo Studio)</footer>
-</div>
+<footer><nav aria-label="Seiten"><a href="/">Start</a><a href="/datenschutz/">Datenschutz</a><a href="/impressum/">Impressum</a></nav>© 2026 Julius Grimm (Levo Studio)</footer>
 </body>
 </html>

@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          xcrun simctl list runtimes
+
+      - name: Check CloudKit field encryption
+        run: python3 scripts/check-encryption.py
+
+      - name: Pick a simulator
+        run: |
+          UDID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          devices = json.load(sys.stdin)["devices"]
+          found = [(runtime, d) for runtime, items in devices.items() if ".iOS-" in runtime for d in items if d["name"].startswith("iPhone")]
+          found.sort(key=lambda t: [int(p) for p in t[0].split(".iOS-")[1].split("-")])
+          print(found[-1][1]["udid"])
+          ')
+          echo "SIMULATOR_ID=$UDID" >> "$GITHUB_ENV"
+          echo "Using simulator $UDID"
+
+      # Serial on purpose: the sync tests wait on the wall clock with
+      # 10-second deadlines. Run in parallel on a small runner, single tests
+      # take longer than that and fail although the code is fine.
+      - name: Build and test
+        run: |
+          xcodebuild test \
+            -project Score.xcodeproj -scheme Score \
+            -destination "id=$SIMULATOR_ID" \
+            -parallel-testing-enabled NO \
+            CODE_SIGNING_ALLOWED=NO

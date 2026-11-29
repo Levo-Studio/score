@@ -57,7 +57,7 @@ Dateien: `Score/Features/Subjects/`, `Score/Features/GradeEntry/`
 ## Die Rechnung
 
 **Kursblock und Prüfungsblock** nach der Abiturverordnung Baden-Württembergs,
-Note aus der amtlichen Tabelle. Ausführlich im [README](README.md#die-rechnung).
+Note aus der amtlichen Tabelle. Ausführlich in [docs/calculation.md](docs/calculation.md).
 
 **Aufschlüsselung zum Aufklappen** — jede Zwischenzahl der Rechnung: welche 40
 Kurse zählen, welche zwei Leistungsfächer doppelt, woher die Kurse kommen, wo
@@ -86,8 +86,8 @@ Dateien: `Score/Features/Breakdown/`, `Score/Calculation/`
 
 **Begrüssung**, die sich nach dem Stand richtet — motivierend, ohne zu lügen.
 
-**Kurse des Halbjahres**, die vier zuletzt bearbeiteten zuerst, bei gleichem
-Stand alphabetisch. Antippen führt direkt ins Fach.
+**Kurse des Halbjahres**: die vier zuletzt bearbeiteten, bei gleichem Stand
+alphabetisch. Antippen führt direkt ins Fach.
 
 Dateien: `Score/Features/Dashboard/`
 
@@ -179,9 +179,9 @@ Dateien: `Score/Core/Design/`, `Score/Resources/`
 
 Ehrlichkeitshalber, damit niemand doppelt sucht:
 
-- **Andere Bundesländer.** Fünf stehen zur Auswahl, gerechnet wird nur
-  Baden-Württemberg — siehe „Neues Bundesland hinzufügen" in
-  [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Andere Bundesländer.** Fünf stehen in der Liste, wählbar und gerechnet ist
+  nur Baden-Württemberg. Siehe „Neues Bundesland hinzufügen" in
+  [CONTRIBUTING.md](CONTRIBUTING.md#neues-bundesland-hinzufügen).
 - **Getrennte Fächer je Profil.** Profile teilen sich den Fächerbestand.
 - **Widgets, Mitteilungen, Apple Watch, Mac.**
 - **Notenziel-Rechner** („was brauche ich noch für 1,9").

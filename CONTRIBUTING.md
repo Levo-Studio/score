@@ -23,11 +23,10 @@ man nicht mehr weiss, ob die Gewichtung in Spalte F noch stimmt. Genau dafür is
 Score gebaut: damit die Zahl stimmt und man sieht, wie sie zustande kommt.
 
 Das Problem hat aber jeder Abiturient in jedem Bundesland, und die sechzehn
-Formeln baue ich nicht alleine. Die App stand in unter einer Woche bei Apple in
-der Prüfung — was mich dabei zum Mäusemelken gebracht hat, war ausschliesslich
-die Formel. Und das war das Land, dessen Verordnung ich auswendig kann. Wenn
-Leute mitbauen, wird daraus etwas, das tatsächlich allen hilft. Sonst bleibt es
-eine gute App für ein Bundesland.
+Formeln baue ich nicht alleine. Am meisten Zeit hat mich die Formel gekostet,
+und das in dem Land, dessen Verordnung ich auswendig kann. Wenn Leute mitbauen,
+wird daraus etwas, das allen hilft. Sonst bleibt es eine App für ein
+Bundesland.
 
 ## Setup
 
@@ -74,11 +73,12 @@ Score/
   Calculation/       Rechenkern: SubjectMath, BlockOneCalculator,
                      BlockTwoCalculator, AbiturGradeTable, AbiturResult
   Models/            SwiftData-Modelle (@Model), SubjectKind, SubjectCatalog
-  Core/Data/         ModelContainer, Rückfallstufen, Import/Export-Grundlagen
+  Core/Data/         ModelContainer, Rückfallstufen, Löschen, Rücknahme
   Core/Design/       ScorePalette, ScoreMetrics, ScoreTypography, ScoreMotion
   Core/Design/Components/  wiederverwendbare Bausteine (Chips, Blätter, Tab-Bar)
   Core/Settings/     iCloud-Abgleich, Zustand, Fehlerübersetzung
-  Core/Formatting/   Zahlen- und Datumsformate
+  Core/Formatting/   Zahlenformate und Sprache
+  Core/Media/        Profilbild
   Features/          ein Ordner je Bildschirm: Dashboard, Subjects, Breakdown,
                      GradeEntry, Onboarding, Profile, Settings, Root, Pad
   Resources/         Localizable.xcstrings, Schriften
@@ -172,11 +172,11 @@ Erst die unangenehme Wahrheit: **Es gibt keine Bundesland-Abstraktion.** Kein
 Protokoll, kein Strategy-Pattern, keine Konfiguration. Baden-Württemberg ist im
 Rechenkern und in den Modellen fest verdrahtet.
 
-`FederalState.all` in `Score/Models/StudentProfile.swift:142` listet fünf Länder
-zur Auswahl, und `StudentProfile.federalState` speichert die Wahl als `String` —
-aber **kein einziger Rechenschritt liest diesen Wert**. Wer im Onboarding Bayern
-wählt, bekommt trotzdem die BW-Rechnung. Das ist heute schlicht falsch, und es
-gehört zum ersten, was ein Bundesland-Beitrag geradebiegen muss.
+`FederalState.all` in `Score/Models/StudentProfile.swift` listet fünf Länder.
+Wählbar ist nur Baden-Württemberg (`FederalState.isSupported`), die übrigen
+stehen gesperrt in der Liste. `StudentProfile.federalState` speichert die Wahl
+als `String`, aber **kein Rechenschritt liest diesen Wert**. Ein
+Bundesland-Beitrag muss das als Erstes ändern.
 
 Ein neues Land ist deshalb kein „neue Datei anlegen und registrieren", sondern
 zwei Schritte.
@@ -188,14 +188,14 @@ ersten neuen Formel. Betroffen sind:
 
 | Datei | Was dort BW-spezifisch ist |
 |---|---|
-| `Score/Calculation/BlockOneCalculator.swift:128-141` | `totalCourseCount = 40`, `weightingCount = 48`, `doubleWeightedSubjectCount = 2`, `maximumPoints = 600`, `passingPoints = 200` — dazu die Klammer- und Auswahllogik |
-| `Score/Calculation/BlockTwoCalculator.swift:52-64` | `examCount = 5`, `weight = 4`, `maximumPoints = 300`, `passingPoints = 100`, `writtenWeightInCombination = 2` |
-| `Score/Calculation/AbiturGradeTable.swift:54ff` | die Stufentabelle aus Anlage 2 AGVO |
-| `Score/Calculation/AbiturResult.swift:43-49` | die drei Mindestbedingungen als `FailedCondition` |
-| `Score/Models/SubjectKind.swift:16-19` | `leistungsfach` / `pflichtBasisfach` / `wahlBasisfach` — BW-Vokabular, und die Rohwerte `"kernfach"` / `"basisfach"` liegen bereits in iCloud |
+| `Score/Calculation/BlockOneCalculator.swift` | `totalCourseCount = 40`, `weightingCount = 48`, `doubleWeightedSubjectCount = 2`, `maximumPoints = 600`, `passingPoints = 200` — dazu die Klammer- und Auswahllogik |
+| `Score/Calculation/BlockTwoCalculator.swift` | `examCount = 5`, `weight = 4`, `maximumPoints = 300`, `passingPoints = 100`, `writtenWeightInCombination = 2` |
+| `Score/Calculation/AbiturGradeTable.swift` | die Stufentabelle aus Anlage 2 AGVO |
+| `Score/Calculation/AbiturResult.swift` | die drei Mindestbedingungen als `FailedCondition` |
+| `Score/Models/SubjectKind.swift` | `leistungsfach` / `pflichtBasisfach` / `wahlBasisfach` — BW-Vokabular, und die Rohwerte `"kernfach"` / `"basisfach"` liegen bereits in iCloud |
 | `Score/Models/SubjectCatalog.swift` | Fächervorlagen und `requiredBasicSubjectNames` nach BW-Regel |
-| `Score/Models/SemesterResult.swift:77` | `Semester.labels = ["1/4", "2/4", "3/4", "4/4"]` — vier Halbjahre |
-| `Score/Models/StudentProfile.swift:128-136` | `ClassLevel.kursstufe1` / `.kursstufe2` |
+| `Score/Models/SemesterResult.swift` | `Semester.labels = ["1/4", "2/4", "3/4", "4/4"]` — vier Halbjahre |
+| `Score/Models/StudentProfile.swift` | `ClassLevel.kursstufe1` / `.kursstufe2` |
 | `Score/Features/Onboarding/`, `Score/Features/Breakdown/` | Texte, die die BW-Regel erklären, teils mit festen Zahlen im Satz |
 
 Zwei Fallstricke, die du vorher wissen willst:
@@ -206,7 +206,7 @@ Migration — und verschlüsselte Felder lassen sich nach dem ersten
 Production-Deploy nicht mehr ändern. Wenn dein Entwurf ohne Modelländerung
 auskommt, ist er deshalb fast immer der bessere.
 
-**Die Struktur `SubjectInput` in `Score/Calculation/SubjectMath.swift:202` ist
+**Die Struktur `SubjectInput` in `Score/Calculation/SubjectMath.swift` ist
 der Übergabepunkt** zwischen Datenbank und Rechenkern. Wenn irgendwo ein
 Bundesland hineingereicht wird, dann hier — nicht in den `@Model`-Klassen.
 
@@ -242,8 +242,8 @@ DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild test \
   CODE_SIGNING_ALLOWED=NO
 ```
 
-Stand heute: **487 Tests in 60 Suites**, grün. Ein PR, der sie rot macht, wird
-nicht gemergt — auch dann nicht, wenn der rote Test „schon vorher komisch war".
+Stand heute: **487 Tests in 60 Suites**. Ein PR, der sie rot macht, wird nicht
+gemergt, auch wenn der rote Test „schon vorher komisch war".
 Ist er tatsächlich kaputt, repariere ihn in einem eigenen Commit und schreib
 dazu, warum er falsch lag.
 
@@ -313,7 +313,7 @@ mit — im **selben PR**, nicht hinterher:
 | Datei | Wann fällig |
 |---|---|
 | [`FEATURES.md`](FEATURES.md) | Immer, wenn ein Feature dazukommt, verschwindet oder sich merklich anders verhält. Auch der Abschnitt „Was es (noch) nicht gibt" will gepflegt sein — was du gebaut hast, steht dort vielleicht noch als Lücke. |
-| [`README.md`](README.md) | Wenn sich etwas ändert, das im README steht: die Rechnung, die Architektur, Zahlen wie Tests oder Katalog-Schlüssel, die Bau-Anleitung. |
+| [`README.md`](README.md), [`docs/`](docs/) | Wenn sich etwas ändert, das dort steht: die Rechnung ([`docs/calculation.md`](docs/calculation.md)), die Architektur ([`docs/architecture.md`](docs/architecture.md)), Zahlen wie Tests oder Katalog-Schlüssel, die Bau-Anleitung. |
 | `CONTRIBUTING.md` | Wenn sich ändert, wie man beiträgt — neue Abhängigkeit, neuer Testbefehl, neue Struktur. |
 
 Warum ich darauf bestehe: Ich habe beim Aufräumen vier Zahlen im README
@@ -354,8 +354,8 @@ die Antwort „nein" ist. Bei nein genügt das Häkchen. Bei ja gehört hinein:
   müssen.
 - **Das Ergebnis von `python3 scripts/check-encryption.py`**, mit Ausgabe. Heute
   meldet es „31 von 31 gespeicherten Attributen verschlüsselt, 4 Beziehungen
-  ausgenommen" und beendet sich mit 0. Etwas anderes als Exit 0 ist kein
-  Diskussionsgegenstand, sondern ein Fehler im PR.
+  ausgenommen" und beendet sich mit 0. Alles andere als Exit 0 ist ein Fehler
+  im PR.
 
 ```bash
 python3 scripts/check-encryption.py
@@ -376,7 +376,9 @@ immer der bessere.
 
 ## Vom PR bis in den App Store
 
-1. Du machst den PR auf. Ich lese ihn selbst und kommentiere.
+1. Du machst den PR auf und trägst dich darin selbst in die
+   [Credits](README.md#credits) ein. Die Regeln dafür stehen dort. Ich lese den
+   PR selbst und kommentiere.
 2. Was ich anmerke, arbeitest du ein. **Alle offenen Punkte werden geschlossen,
    bevor gemergt wird** — auch die kleinen. Wenn du anderer Meinung bist, sag
    das; ich habe mich in diesem Projekt oft genug geirrt.
@@ -384,9 +386,8 @@ immer der bessere.
 4. Ich baue das Archiv in Xcode, lade es hoch und reiche die Version bei Apple
    ein. Das übernehme ich, weil Zertifikat und App-Store-Zugang an mir hängen.
 5. Ich sage dir Bescheid, sobald deine Änderung live ist.
-6. Du darfst dich in die Credits im [README](README.md#credits) eintragen — die
-   Regeln dafür stehen dort. Ausserdem stehst du in den Release-Notes bei Apple,
-   siehe unten.
+6. Ab dann stehst du in den Credits und in den Release-Notes bei Apple, siehe
+   unten.
 
 Wie lange Schritt 4 dauert, hängt an Apple. Üblich ist ein Tag, manchmal drei.
 
@@ -429,8 +430,8 @@ So sieht ein brauchbarer Vorschlag aus:
   ausdrücklich „keine, weil nichts für Nutzer sichtbar" und lässt das Feld nicht
   einfach leer. Leer heisst für mich vergessen.
 
-Gut — zwei echte Änderungen aus der Historie, so wie sie im Store stehen
-könnten, die zweite davon aus einem Beitrag von aussen:
+Gut: zwei Änderungen aus der Historie, so wie sie im Store stehen könnten. Bei
+der zweiten steht zur Veranschaulichung die Zeile für einen Beitrag von aussen:
 
 ```
 Bei der Einrichtung ging es mit drei Leistungsfächern nicht mehr weiter.
@@ -457,41 +458,26 @@ verloren haben, und kein einziger Satz darüber, was der Nutzer davon hat.
 
 ## Wie ich mit KI arbeite
 
-Ja, ich benutze Claude. Wer bitte nicht.
-
-Aber nicht zum Vibecoden. Ich benutze es so, wie ein Architekt sein Werkzeug
-benutzt: Ich entscheide, was gebaut wird und wie es aussehen soll, das Werkzeug
-setzt um, und ich lese jede Zeile, die dabei herauskommt, bevor sie hier
-landet. Was ich nicht erklären kann, kommt nicht rein — dieselbe Latte, die ich
-an deine PRs lege.
+Ich benutze Claude. Ich entscheide, was gebaut wird und wie es aussehen soll,
+und ich lese jede Zeile, bevor sie hier landet. Was ich nicht erklären kann,
+kommt nicht rein. Dieselbe Latte lege ich an deine PRs.
 
 Im Repo liegt eine [`CLAUDE.md`](CLAUDE.md) mit den Projektregeln: Rechenkern
 ohne Datenbank, keine Modellobjekte in der Navigation, Design-Schicht als
 einzige Quelle für Farbe, Mass und Bewegung, Kommentare auf Deutsch, die das
-Warum erklären. Wenn du mit Claude arbeitest, benutz sie gern. Sie sorgt dafür,
-dass dabei Code herauskommt, der zu diesem Projekt passt, statt generischem
-SwiftUI mit `.padding(17)` und englischen Strings.
+Warum erklären. Wenn du mit einem KI-Werkzeug arbeitest, lass es zuerst
+`CONTRIBUTING.md`, `CLAUDE.md` und `README.md` lesen. Das spart die Runde, in
+der du hinterher Literale, englische Strings und Kommentare geradeziehst.
 
-Sag ihm am Anfang, es soll `CONTRIBUTING.md`, `CLAUDE.md` und `README.md` lesen,
-bevor es irgendetwas anfasst. Das kostet dich einen Satz und spart dir die Runde,
-in der du hinterher Literale, englische Strings und Kommentare geradeziehst.
-
-Was ich **nicht** will: PRs, die erkennbar niemand gelesen hat. Halb passende
-Kommentare, Tests, die nichts prüfen, Code, der zufällig grün wird. Das Werkzeug
-ist mir egal, das Ergebnis nicht. Wer hier einen PR aufmacht, steht dafür gerade
-und kann jede Zeile darin erklären — und zwar auch die, die er nicht selbst
-getippt hat.
-
-Ich sage das so offen, weil mir das Projekt wichtig ist und ich will, dass Leute
-beitragen. Wer erst raten muss, ob KI hier verpönt ist, macht am Ende gar
-nichts auf. Also: benutz, was du willst, und steh dafür ein.
+Welches Werkzeug du benutzt, ist mir egal. Wer einen PR aufmacht, kann jede
+Zeile darin erklären, auch die, die er nicht selbst getippt hat. PRs, die
+erkennbar niemand gelesen hat, nehme ich nicht an.
 
 ## Harte Regeln
 
-> **Ein PR, der diese Regeln verletzt, wird ohne inhaltliche Diskussion
-> geschlossen.** Nicht aus Prinzipienreiterei: Ich lese jeden PR selbst, und
-> zwar in meiner Freizeit. Ein Beitrag, bei dem ich erst Commits auseinander
-> sortieren muss, kostet mich mehr Zeit als ihn selbst zu schreiben.
+Ich lese jeden PR selbst, in meiner Freizeit. Ein Beitrag, bei dem ich erst
+Commits auseinandersortieren muss, kostet mich mehr Zeit, als ihn selbst zu
+schreiben. Deshalb gelten für jeden PR diese Regeln.
 
 **Kleine Einzelcommits. Ein Commit = eine logische Änderung.**
 Keine Bulk-Commits, kein „fix stuff", und Formatierung nie im selben Commit wie
@@ -521,7 +507,7 @@ a8946f2  feat(dashboard): die Kurse im Halbjahr führen ins Fach und stehen nach
 ```
 
 **So sieht ein sauberer Beitrag im Code aus.**
-Aus `Score/Calculation/BlockTwoCalculator.swift:129-137` — acht Zeilen
+Aus `Score/Calculation/BlockTwoCalculator.swift`: sechs Zeilen
 Begründung über zwei Zeilen Code, und das Beispiel im Kommentar ist genau der
 Fall, an dem es vorher falsch war:
 
@@ -537,7 +523,7 @@ Fall, an dem es vorher falsch war:
         }
 ```
 
-Und aus `Score/Calculation/AbiturGradeTable.swift:54-56` — die amtliche Tabelle
+Und aus `Score/Calculation/AbiturGradeTable.swift`: Die amtliche Tabelle
 steht als Tabelle da, Zeile für Zeile gegen die Anlage prüfbar, nicht als
 Gerade:
 
@@ -572,10 +558,10 @@ Prozent stimmt, merkt den Fehler genau dann, wenn es zu spät ist.
 
 ## Lizenz
 
-Score ist **Open Source mit Grenzen** (siehe [`LICENSE`](LICENSE)). Lesen, ändern,
-selbst bauen und für sich ausführen ist erlaubt — und du darfst deine Fassung
-kostenlos über dein eigenes TestFlight an einen begrenzten Kreis verteilen, unter
-eigenem Namen und mit Hinweis auf die Herkunft.
+Score ist **source-available**, nicht Open Source (siehe [`LICENSE`](LICENSE)).
+Lesen, ändern, selbst bauen und für sich ausführen ist erlaubt. Du darfst deine
+Fassung auch kostenlos über dein eigenes TestFlight an einen begrenzten Kreis
+verteilen, unter eigenem Namen und mit Hinweis auf die Herkunft.
 
 Nicht erlaubt: App Store oder ein anderer Store, Verkauf und jede entgeltliche
 Weitergabe, das Auftreten als Urheber oder Anbieter von Score, die Nutzung von

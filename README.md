@@ -85,4 +85,4 @@ eigenes TestFlight an einen begrenzten Kreis verteilen. Nicht erlaubt: App Store
 und andere Stores, Verkauf, Name, Marke, Logo oder Gestaltung für ein eigenes
 Produkt. Es gilt der Text in [`LICENSE`](LICENSE).
 
-© 2026 Levo Studio
+© 2026 Julius Grimm (Levo Studio)

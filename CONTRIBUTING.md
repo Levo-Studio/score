@@ -159,8 +159,8 @@ Bindestriche, konkret. `fix/klammern-in-der-aufschluesselung` sagt etwas,
 | `release/` | Vorbereitung einer Version |
 | `revert/` | Rücknahme |
 
-Kein Präfix, das nach dem benutzten Werkzeug benannt ist — kein `claude/`, kein
-`codex/`. Der Branch heisst nach der Arbeit, nicht nach dem Hammer.
+Kein Präfix, das nach dem benutzten Werkzeug benannt ist. Der Branch heisst
+nach der Arbeit, nicht nach dem Hammer.
 
 Ein Branch, ein Thema. Merkst du mittendrin, dass ein grösseres Stück dazukommt,
 das für sich steht: mach dafür einen eigenen auf. Zwei Themen in einem PR heissen,
@@ -456,23 +456,6 @@ Fix in SubjectSelectionView.swift.
 Version, Hash, Dateiname, Klassenname — vier Dinge, die im Store nichts
 verloren haben, und kein einziger Satz darüber, was der Nutzer davon hat.
 
-## Wie ich mit KI arbeite
-
-Ich benutze Claude. Ich entscheide, was gebaut wird und wie es aussehen soll,
-und ich lese jede Zeile, bevor sie hier landet. Was ich nicht erklären kann,
-kommt nicht rein. Dieselbe Latte lege ich an deine PRs.
-
-Im Repo liegt eine [`CLAUDE.md`](CLAUDE.md) mit den Projektregeln: Rechenkern
-ohne Datenbank, keine Modellobjekte in der Navigation, Design-Schicht als
-einzige Quelle für Farbe, Mass und Bewegung, Kommentare auf Deutsch, die das
-Warum erklären. Wenn du mit einem KI-Werkzeug arbeitest, lass es zuerst
-`CONTRIBUTING.md`, `CLAUDE.md` und `README.md` lesen. Das spart die Runde, in
-der du hinterher Literale, englische Strings und Kommentare geradeziehst.
-
-Welches Werkzeug du benutzt, ist mir egal. Wer einen PR aufmacht, kann jede
-Zeile darin erklären, auch die, die er nicht selbst getippt hat. PRs, die
-erkennbar niemand gelesen hat, nehme ich nicht an.
-
 ## Harte Regeln
 
 Ich lese jeden PR selbst, in meiner Freizeit. Ein Beitrag, bei dem ich erst
@@ -485,8 +468,8 @@ Logik. Wenn du beim Lesen einer Datei nebenbei Einrückungen geradeziehst: eigen
 Commit.
 
 **Commit-Messages enthalten ausschliesslich die Änderung.**
-Keine Tool-Trailer. Kein `Co-Authored-By: Claude`, kein Codex, kein „Generated
-with", keine Sitzungs-IDs. Wenn dir ein Werkzeug beim Schreiben geholfen hat:
+Keine Tool-Trailer. Kein `Co-Authored-By`, kein „Generated with", keine
+Sitzungs-IDs. Wenn dir ein Werkzeug beim Schreiben geholfen hat:
 schön, das ist deine Sache und gehört nicht in die Historie.
 
 **Format: Conventional Commits, Beschreibung auf Deutsch.**

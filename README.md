@@ -56,8 +56,6 @@ DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild \
   CODE_SIGNING_ALLOWED=NO build
 ```
 
-Release-Builds laufen über Xcode Cloud: [docs/xcode-cloud.md](docs/xcode-cloud.md).
-
 Tests und Regeln für Beiträge: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits

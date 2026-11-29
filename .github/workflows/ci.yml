@@ -51,3 +51,23 @@ jobs:
             -destination "id=$SIMULATOR_ID" \
             -parallel-testing-enabled NO \
             CODE_SIGNING_ALLOWED=NO
+
+  # One stable check name for branch protection. It passes only when every
+  # job above passed, so "gate" is the only required check in the ruleset.
+  gate:
+    if: always()
+    needs: [test]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: All jobs passed
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "Job results: $RESULTS"
+          for result in $RESULTS; do
+            if [ "$result" != "success" ]; then
+              echo "::error::A job did not pass ($result)"
+              exit 1
+            fi
+          done

@@ -1,256 +1,144 @@
-Score Source-Available License
-Version 2.0
-
-Copyright (c) 2026 Julius Grimm (Levo Studio). Alle Rechte vorbehalten.
-
-## In kurz
-
-Der Code von Score ist offen. Du darfst ihn lesen, klonen, ändern, selbst bauen
-und auf deinen Geräten benutzen — und du darfst deine eigene Fassung über dein
-eigenes TestFlight kostenlos an einen überschaubaren Kreis verteilen. Was du
-nicht darfst: Score verkaufen, in den App Store bringen oder dich als Urheber
-oder Anbieter ausgeben, unter welchem Namen auch immer. Score ist und bleibt ein
-Produkt von Levo Studio. Pull Requests sind ausdrücklich erwünscht, jeder Beitrag
-wird in den Credits genannt.
-
-Das ist keine Open-Source-Lizenz im Sinne der Open Source Definition, weil sie
-die Veröffentlichung und die kommerzielle Nutzung einschränkt. Ab hier stehen die
-Paragrafen. Wenn die Zusammenfassung und die Paragrafen sich widersprechen, gelten
-die Paragrafen.
-
-## 1. Annahme
-
-Wer eine der unten eingeräumten Erlaubnisse nutzt, nimmt diese Lizenz an. Wer sie
-nicht annimmt, hat keine Rechte an der Software.
-
-## 2. Rechteeinräumung
-
-Unter den Bedingungen und Grenzen dieser Lizenz räumt der Lizenzgeber dir ein
-weltweites, unentgeltliches, nicht ausschliessliches, nicht übertragbares und
-nicht unterlizenzierbares Recht ein,
-
-  (a) den Quellcode der Software abzurufen, zu lesen und zu studieren;
-
-  (b) die Software auf Geräten, die du besitzt oder kontrollierst, zu
-      vervielfältigen, zu kompilieren, zu bauen und auszuführen;
-
-  (c) die Software für deine eigene Nutzung zu ändern und die geänderte Fassung
-      unter (b) zu bauen und auszuführen;
-
-  (d) die Software oder deine geänderte Fassung nach Massgabe von Abschnitt 4
-      über dein eigenes TestFlight zu verteilen; und
-
-  (e) unveränderte, vollständige Kopien der Software nach Massgabe von
-      Abschnitt 5 weiterzugeben.
-
-Weitere Rechte werden nicht eingeräumt. Abschnitt 3 begrenzt diese Einräumung und
-geht ihr im Zweifel vor.
-
-## 3. Was nicht erlaubt ist
-
-Ohne gesonderte schriftliche Vereinbarung mit dem Lizenzgeber ist untersagt:
-
-  (a) die Software oder eine daraus abgeleitete Fassung im App Store, in einem
-      anderen App-Store, Marktplatz oder Vertriebskanal zu veröffentlichen —
-      gleich unter welchem Namen und gleich in wessen Entwicklerkonto;
-
-  (b) die Software oder eine daraus abgeleitete Fassung zu verkaufen, zu
-      vermieten, zu verleasen, zu unterlizenzieren oder auf sonstige Weise gegen
-      Entgelt oder eine andere Gegenleistung weiterzugeben;
-
-  (c) die Software zu nutzen, um Dritten ein Produkt oder einen Dienst
-      anzubieten, entgeltlich oder unentgeltlich, einschliesslich jedes
-      gehosteten oder als Software-as-a-Service betriebenen Angebots;
-
-  (d) die Software in ein kommerziell angebotenes Produkt oder einen kommerziell
-      angebotenen Dienst einzubauen;
-
-  (e) sich als Urheber, Herausgeber oder Anbieter von Score auszugeben oder
-      diesen Eindruck zu erwecken;
-
-  (f) eine geänderte Fassung der Software öffentlich zugänglich zu machen, zu
-      veröffentlichen oder öffentlich zu verbreiten; ausgenommen ist allein die
-      Verteilung nach Abschnitt 4 und das Einreichen von Beiträgen nach
-      Abschnitt 6;
-
-  (g) Urheber-, Lizenz- oder Herkunftshinweise in der Software zu entfernen, zu
-      verändern oder unkenntlich zu machen.
-
-Ein öffentlicher Fork des Quellcodes auf einer Code-Hosting-Plattform, der die
-Hinweise nach (g) unverändert lässt und der Vorbereitung eines Beitrags nach
-Abschnitt 6 oder dem eigenen Gebrauch dient, gilt nicht als Veröffentlichung im
-Sinne von (f).
-
-## 4. Eigenes TestFlight
-
-Du darfst deine Fassung der Software über ein TestFlight-Programm deines eigenen
-Apple-Entwicklerkontos verteilen. Dafür gilt:
-
-  (a) unentgeltlich — weder für den Zugang zum Build noch für die App selbst noch
-      für etwas, das daran gekoppelt ist, darf ein Entgelt verlangt werden;
-
-  (b) an einen begrenzten Kreis, den du persönlich kennst oder der dich
-      persönlich angefragt hat. Ein öffentlicher TestFlight-Link, eine Verteilung
-      über soziale Netzwerke, Foren, Werbung oder Presse ist keine Verteilung an
-      einen begrenzten Kreis;
-
-  (c) kein Einreichen zur App-Store-Freigabe. TestFlight-Beta-Prüfung ist davon
-      unberührt;
-
-  (d) unter einem eigenen Namen und einem eigenen App-Symbol, wenn du die
-      Software geändert hast. Abschnitt 7 gilt;
-
-  (e) mit einem sichtbaren Hinweis in der App oder in der TestFlight-Beschreibung,
-      dass die Fassung auf Score von Levo Studio beruht, nicht von Levo Studio
-      stammt und von Levo Studio nicht unterstützt wird.
-
-## 5. Weitergabe unveränderter Kopien
-
-Wer unveränderte Kopien der Software weitergibt, muss
-
-  (a) sie vollständig und unverändert weitergeben, einschliesslich des gesamten
-      erhaltenen Quellcodes;
-
-  (b) diese Lizenzdatei unverändert beilegen;
-
-  (c) alle Urheber-, Lizenz- und Herkunftshinweise erhalten; und
-
-  (d) dafür kein Entgelt und keine sonstige Gegenleistung verlangen und dem
-      Empfänger keine zusätzlichen oder abweichenden Bedingungen auferlegen.
-
-## 6. Beiträge
-
-Beiträge sind erwünscht. Wer eine Idee hat, die Score besser macht, soll einen
-Pull Request stellen.
-
-  (a) Wer einen Beitrag einreicht, räumt dem Lizenzgeber ein weltweites,
-      unentgeltliches, unwiderrufliches, zeitlich unbefristetes, nicht
-      ausschliessliches und unterlizenzierbares Recht ein, den Beitrag zu
-      vervielfältigen, zu ändern, zu verbreiten, öffentlich zugänglich zu machen
-      und zu verwerten — im Projekt, in der veröffentlichten App und in künftigen
-      Fassungen, auch wenn diese entgeltlich angeboten werden.
-
-  (b) Die Urheberschaft am Beitrag bleibt beim Beitragenden. Die Rechteeinräumung
-      nach (a) ist keine Übertragung der Urheberschaft.
-
-  (c) Der Beitragende wird in den Credits des Projekts genannt. Die Regeln für
-      den Eintrag stehen im README.
-
-  (d) Wer einen Beitrag einreicht, versichert, dass er die dafür nötigen Rechte
-      hat und dass der Beitrag keine Rechte Dritter verletzt.
-
-  (e) Der Lizenzgeber ist nicht verpflichtet, einen Beitrag anzunehmen, zu
-      übernehmen oder zu veröffentlichen.
-
-## 7. Marken und Gestaltung
-
-Diese Lizenz räumt keine Rechte an Marken, Kennzeichen, Namen, Logos oder
-Produktnamen von Levo Studio ein, insbesondere nicht an den Bezeichnungen
-"Levo Studio" und "Score" und nicht am App-Symbol, an der Wort-Bild-Marke und an
-der visuellen Gestaltung der App.
-
-Du darfst diese Zeichen nicht für ein eigenes Produkt, einen eigenen Dienst oder
-eine eigene Fassung der Software verwenden und nicht so auftreten, dass eine
-Verbindung zu Levo Studio oder eine Billigung durch Levo Studio nahegelegt wird.
-
-Erlaubt ist die blosse sachliche Nennung: dass deine Fassung auf Score von
-Levo Studio beruht, darfst du sagen. Nach Abschnitt 4 (e) musst du es sogar.
-
-## 8. Patente
-
-Diese Lizenz räumt keine Patentrechte ein, weder ausdrücklich noch
-stillschweigend. Wer ein Patentverfahren mit der Behauptung einleitet oder
-wissentlich unterstützt, die Software verletze ein Patent, verliert alle Rechte
-aus dieser Lizenz mit sofortiger Wirkung.
-
-## 9. Beendigung
-
-Deine Rechte aus dieser Lizenz enden automatisch, wenn du gegen eine ihrer
-Bedingungen verstösst.
-
-Ist der Verstoss heilbar, leben deine Rechte rückwirkend wieder auf, sofern du
-den Verstoss innerhalb von 30 Tagen ab Kenntnis abstellst und dir nicht schon
-einmal nach diesem Abschnitt Rechte wieder eingeräumt wurden.
-
-Die Abschnitte 3 (g), 6, 7, 10, 11 und 13 gelten über die Beendigung hinaus fort.
-Endet deine Lizenz, musst du jede Verteilung nach Abschnitt 4 unverzüglich
-einstellen.
-
-## 10. Gewährleistungsausschluss
-
-DIE SOFTWARE WIRD OHNE MÄNGELGEWÄHR UND OHNE JEDE GEWÄHRLEISTUNG BEREITGESTELLT,
-WEDER AUSDRÜCKLICH NOCH STILLSCHWEIGEND, EINSCHLIESSLICH DER GEWÄHRLEISTUNG DER
-MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK, DER RECHTSINHABERSCHAFT
-UND DER NICHTVERLETZUNG VON RECHTEN DRITTER. IST DIESER AUSSCHLUSS NACH
-ANWENDBAREM RECHT UNWIRKSAM, GILT ER IM WEITESTGEHENDEN ZULÄSSIGEN UMFANG.
-
-Die Software berechnet einen unverbindlichen Richtwert für einen Notendurchschnitt.
-Sie ist keine amtliche Auskunft über ein Prüfungsergebnis. Für die Richtigkeit der
-Werte und für die Übereinstimmung mit einer geltenden Prüfungsordnung wird nicht
-eingestanden.
-
-## 11. Haftungsbeschränkung
-
-Der Lizenzgeber haftet nicht für Schäden, die aus dieser Lizenz oder aus der
-Nutzung oder Nichtnutzbarkeit der Software entstehen, insbesondere nicht für
-mittelbare Schäden, Folgeschäden, entgangenen Gewinn, entgangene Einnahmen,
-Datenverlust oder entgangene Chancen — gleich aus welchem Rechtsgrund.
-
-Unberührt bleibt die Haftung für Vorsatz und grobe Fahrlässigkeit, für die
-Verletzung von Leben, Körper und Gesundheit, nach dem Produkthaftungsgesetz sowie
-für die schuldhafte Verletzung wesentlicher Vertragspflichten; im letzten Fall ist
-die Haftung auf den vertragstypischen, vorhersehbaren Schaden begrenzt. Haftung,
-die nach zwingendem Recht nicht ausgeschlossen oder begrenzt werden kann, wird
-weder ausgeschlossen noch begrenzt.
-
-## 12. Begriffe
-
-**Lizenzgeber** ist Julius Grimm (Levo Studio), Rechteinhaber an der Software.
-
-**Software** ist das unter dieser Lizenz bereitgestellte Werk mit Quellcode,
-Build-Konfiguration, Gestaltungsmitteln und beiliegenden Dateien, in jeder vom
-Lizenzgeber bereitgestellten Fassung.
-
-**Du** ist die natürliche oder juristische Person, die Rechte aus dieser Lizenz
-ausübt.
-
-**Geänderte Fassung** ist jede Bearbeitung, Anpassung, Übersetzung, Erweiterung
-oder sonstige Umgestaltung der Software sowie jedes Werk, das auf ihr aufbaut.
-
-**Beitrag** ist jedes Werk, das jemand bewusst zur Aufnahme in das Projekt
-einreicht, insbesondere per Pull Request.
-
-**Öffentlich** meint jeden über den begrenzten Kreis nach Abschnitt 4 (b)
-hinausgehenden Empfängerkreis.
-
-## 13. Recht und Gerichtsstand
-
-Es gilt das Recht der Bundesrepublik Deutschland unter Ausschluss des UN-Kaufrechts
-und der Verweisungsnormen des internationalen Privatrechts. Zwingende
-Verbraucherschutzvorschriften des Staates, in dem ein Verbraucher seinen
-gewöhnlichen Aufenthalt hat, bleiben unberührt.
-
-Ausschliesslicher Gerichtsstand für alle Streitigkeiten aus oder im Zusammenhang
-mit dieser Lizenz ist Tübingen, soweit ein solcher Gerichtsstand zulässig
-vereinbart werden kann.
-
-Ist eine Bestimmung dieser Lizenz unwirksam, bleiben die übrigen wirksam. An die
-Stelle der unwirksamen Bestimmung tritt, was ihrem Zweck am nächsten kommt.
-
-## 14. Komponenten Dritter
-
-Die mitgelieferten Schriften Archivo und Public Sans stehen gesondert unter der
-SIL Open Font License 1.1. Ihre Lizenztexte liegen bei den Schriftdateien. Diese
-Lizenz beschränkt deine Rechte an diesen Schriften nicht, und die SIL Open Font
-License räumt dir keine Rechte am übrigen Teil der Software ein.
-
-## 15. Weitergehende Rechte
-
-Alles, was hier nicht erlaubt ist — Veröffentlichung in einem Store, kommerzielle
-Nutzung, Weitergabe geänderter Fassungen an die Öffentlichkeit — geht nur mit
-einer gesonderten schriftlichen Vereinbarung. Frag einfach.
+Required Notice: Copyright © 2027 Julius Grimm (Levo Studio) (https://levo-studio.com)
+
+Score is source-available software licensed under the PolyForm Noncommercial
+License 1.0.0 (below). You may use, change and distribute it for any
+noncommercial purpose, as long as anyone who gets a copy also gets these terms.
+Commercial use is not permitted. The license text below sets out the full terms.
 
 ---
 
-Rechteinhaber: **Julius Grimm (Levo Studio)**, Europaplatz 2/1, 72072 Tübingen
-Kontakt: julius@levo-studio.com
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the
+software to do everything you might do with the software
+that would otherwise infringe the licensor's copyright
+in it for any permitted purpose.  However, you may
+only distribute the software according to [Distribution
+License](#distribution-license) and make changes or new works
+based on the software according to [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Distribution License
+
+The licensor grants you an additional copyright license
+to distribute copies of the software.  Your license
+to distribute covers distributing the software with
+changes and new works permitted by [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of
+the software from you also gets a copy of these terms or the
+URL for them above, as well as copies of any plain-text lines
+beginning with `Required Notice:` that the licensor provided
+with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to
+make changes and new works based on the software for any
+permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.
+
+---
+
+Licensor: Julius Grimm (Levo Studio)

@@ -88,10 +88,10 @@ werden entfernt.
 
 ## Lizenz
 
-Source-available, keine Open-Source-Lizenz. Erlaubt: lesen, ändern, selbst
-bauen, auf eigenen Geräten nutzen und eine eigene Fassung kostenlos über dein
-eigenes TestFlight an einen begrenzten Kreis verteilen. Nicht erlaubt: App Store
-und andere Stores, Verkauf, Name, Marke, Logo oder Gestaltung für ein eigenes
-Produkt. Es gilt der Text in [`LICENSE`](LICENSE).
+Source-available unter der [PolyForm Noncommercial License 1.0.0](LICENSE), keine
+Open-Source-Lizenz. Du darfst Score für nichtkommerzielle Zwecke nutzen, ändern
+und weitergeben. Kommerzielle Nutzung ist nicht erlaubt. Rechte an Name und Marke
+gibt die Lizenz nicht. Die Schriften Archivo und Public Sans stehen gesondert
+unter der SIL Open Font License 1.1.
 
-© 2026 Julius Grimm (Levo Studio)
+© 2027 Julius Grimm (Levo Studio)

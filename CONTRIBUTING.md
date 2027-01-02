@@ -541,21 +541,23 @@ Prozent stimmt, merkt den Fehler genau dann, wenn es zu spät ist.
 
 ## Lizenz
 
-Score ist **source-available**, nicht Open Source (siehe [`LICENSE`](LICENSE)).
-Lesen, ändern, selbst bauen und für sich ausführen ist erlaubt. Du darfst deine
-Fassung auch kostenlos über dein eigenes TestFlight an einen begrenzten Kreis
-verteilen, unter eigenem Namen und mit Hinweis auf die Herkunft.
+Score ist **source-available**, nicht Open Source. Es gilt die
+[PolyForm Noncommercial License 1.0.0](LICENSE): Du darfst Score für
+nichtkommerzielle Zwecke nutzen, ändern und weitergeben, kommerziell nicht.
+Rechte an Name und Marke gibt die Lizenz nicht. Score ist und bleibt ein Produkt
+von Levo Studio.
 
-Nicht erlaubt: App Store oder ein anderer Store, Verkauf und jede entgeltliche
-Weitergabe, das Auftreten als Urheber oder Anbieter von Score, die Nutzung von
-Name, Marke, Logo oder Gestaltung für ein eigenes Produkt. Score ist und bleibt
-ein Produkt von Levo Studio.
+Mit einem PR räumst du Julius Grimm (Levo Studio) ein weltweites,
+unentgeltliches, unwiderrufliches, zeitlich unbefristetes, nicht
+ausschliessliches und unterlizenzierbares Recht ein, deinen Beitrag zu
+vervielfältigen, zu ändern, zu verbreiten, öffentlich zugänglich zu machen und zu
+verwerten — im Projekt, in der veröffentlichten App und in künftigen Fassungen,
+auch wenn diese entgeltlich angeboten werden. Du versicherst, dass du die dafür
+nötigen Rechte hast und dein Beitrag keine Rechte Dritter verletzt.
 
-Mit einem PR räumst du Levo Studio das Recht ein, deinen Beitrag im Projekt und
-in der veröffentlichten App zu nutzen, auch in künftigen Fassungen. Deine
-Urheberschaft bleibt bei dir, du stehst in den [Credits](README.md#credits), und
-in den Release-Notes bei Apple wirst du genannt — das ist der Deal, und er gilt
-in beide Richtungen.
+Deine Urheberschaft bleibt bei dir, du stehst in den [Credits](README.md#credits),
+und in den Release-Notes bei Apple wirst du genannt — das ist der Deal, und er
+gilt in beide Richtungen.
 
 ## Kontakt
 
